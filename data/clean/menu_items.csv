@@ -1,0 +1,122 @@
+item_id,item_name,category
+ITEM-0001,U.S. NUTRITION INFORMATION September 2025,UNKNOWN
+ITEM-0002,SANDWICHES,UNKNOWN
+ITEM-0003,Cheesesteaks,UNKNOWN
+ITEM-0004,"6"" Steak Philly",UNKNOWN
+ITEM-0005,"6"" Chipotle Philly",UNKNOWN
+ITEM-0006,Chicken,UNKNOWN
+ITEM-0007,"6"" Chicken & Bacon Ranch",UNKNOWN
+ITEM-0008,"6"" Spicy Nacho Chicken",UNKNOWN
+ITEM-0009,"6"" Honey Mustard BBQ Chicken",UNKNOWN
+ITEM-0010,"6"" Sweet Onion Teriyaki Chicken®",UNKNOWN
+ITEM-0011,Italians,UNKNOWN
+ITEM-0012,"6"" B.M.T.®",UNKNOWN
+ITEM-0013,"6"" Spicy Italian",UNKNOWN
+ITEM-0014,"6"" 5 Meat Italian",UNKNOWN
+ITEM-0015,"6"" Meatball Marinara",UNKNOWN
+ITEM-0016,"6"" Meatball Pepperoni",UNKNOWN
+ITEM-0017,Deli Classics,UNKNOWN
+ITEM-0018,"6"" Oven-Roasted Turkey",UNKNOWN
+ITEM-0019,"6"" Black Forest Ham",UNKNOWN
+ITEM-0020,"6"" Roast Beef",UNKNOWN
+ITEM-0021,"6"" Cold Cut Combo®",UNKNOWN
+ITEM-0022,"6"" Tuna",UNKNOWN
+ITEM-0023,Clubs,UNKNOWN
+ITEM-0024,"6"" All American Club®",UNKNOWN
+ITEM-0025,"6"" Subway Club®",UNKNOWN
+ITEM-0026,Local Favorites **,UNKNOWN
+ITEM-0027,"6"" B.L.T. **",UNKNOWN
+ITEM-0028,"6"" Oven-Roasted Turkey & Ham **",UNKNOWN
+ITEM-0029,"6"" Pizza Sub **",UNKNOWN
+ITEM-0030,"6"" Ham & Turkey Stacker",UNKNOWN
+ITEM-0031,"6"" Turkey & Ranch Delite",UNKNOWN
+ITEM-0032,"6"" Seasoned Steak & Smashed Avocado",UNKNOWN
+ITEM-0033,"6"" Seasoned Steak & Fresh Avocado",UNKNOWN
+ITEM-0034,Black Forest Ham,UNKNOWN
+ITEM-0035,Oven Roasted Turkey,UNKNOWN
+ITEM-0036,WRAPS,UNKNOWN
+ITEM-0037,Steak Philly,UNKNOWN
+ITEM-0038,Chipotle Philly,UNKNOWN
+ITEM-0039,Chicken & Bacon Ranch,UNKNOWN
+ITEM-0040,Spicy Nacho Chicken,UNKNOWN
+ITEM-0041,Honey Mustard BBQ Chicken,UNKNOWN
+ITEM-0042,Sweet Onion Teriyaki Chicken®,UNKNOWN
+ITEM-0043,B.M.T.®,UNKNOWN
+ITEM-0044,Spicy Italian,UNKNOWN
+ITEM-0045,5 Meat Italian,UNKNOWN
+ITEM-0046,Meatball Marinara,UNKNOWN
+ITEM-0047,Meatball Pepperoni,UNKNOWN
+ITEM-0048,Oven-Roasted Turkey,UNKNOWN
+ITEM-0049,Roast Beef,UNKNOWN
+ITEM-0050,Cold Cut Combo®,UNKNOWN
+ITEM-0051,Tuna,UNKNOWN
+ITEM-0052,All American Club®,UNKNOWN
+ITEM-0053,Subway Club®,UNKNOWN
+ITEM-0054,B.L.T. **,UNKNOWN
+ITEM-0055,Turkey & Ham **,UNKNOWN
+ITEM-0056,Pizza Sub **,UNKNOWN
+ITEM-0057,SALADS,UNKNOWN
+ITEM-0058,BREAKFAST & PIZZA & SLIDERS,UNKNOWN
+ITEM-0059,"8"" Pizza**",UNKNOWN
+ITEM-0060,Cheese,UNKNOWN
+ITEM-0061,Bacon**,UNKNOWN
+ITEM-0062,Meatball**,UNKNOWN
+ITEM-0063,Pepperoni,UNKNOWN
+ITEM-0064,Sliders,UNKNOWN
+ITEM-0065,Ham & Jack (includes Pepper Jack Cheese)**,UNKNOWN
+ITEM-0066,Little Cheesesteak (includes American Cheese and Baja Chipotle Sauce)**,UNKNOWN
+ITEM-0067,Turkey (includes Pepper Jack Cheese and Mayonnaise)**,UNKNOWN
+ITEM-0068,"6"" Artisan Italian Bread",UNKNOWN
+ITEM-0069,"6"" Italian Herbs & Cheese Bread",UNKNOWN
+ITEM-0070,"6"" Jalapeño Cheddar Bread**",UNKNOWN
+ITEM-0071,Wrap,UNKNOWN
+ITEM-0072,Mini Artisan Italian Bread,UNKNOWN
+ITEM-0073,Baja Chipotle,UNKNOWN
+ITEM-0074,BBQ Sauce,UNKNOWN
+ITEM-0075,Cheddar Cheese Sauce,UNKNOWN
+ITEM-0076,Creamy Sriracha,UNKNOWN
+ITEM-0077,Honey Mustard,UNKNOWN
+ITEM-0078,Hot Honey Sauce,UNKNOWN
+ITEM-0079,Mayonnaise,UNKNOWN
+ITEM-0080,"Mustard, Yellow",UNKNOWN
+ITEM-0081,Olive Oil Blend,UNKNOWN
+ITEM-0082,Peppercorn Ranch,UNKNOWN
+ITEM-0083,Sweet Onion Teriyaki,UNKNOWN
+ITEM-0084,"Pepper, Black",UNKNOWN
+ITEM-0085,Salt,UNKNOWN
+ITEM-0086,"Avocado, Sliced **",UNKNOWN
+ITEM-0087,"Avocado, Smashed **",UNKNOWN
+ITEM-0088,Cucumbers (3 slices),UNKNOWN
+ITEM-0089,Lettuce,UNKNOWN
+ITEM-0090,Onions,UNKNOWN
+ITEM-0091,"Pickles, Crinkle (3 chips)",UNKNOWN
+ITEM-0092,"Spinach, Baby",UNKNOWN
+ITEM-0093,Tomatoes (3 wheels),UNKNOWN
+ITEM-0094,"Cheese Amount on 6"" sandiwch, salad or wrap",UNKNOWN
+ITEM-0095,American,UNKNOWN
+ITEM-0096,"Monterey Cheddar, Shredded",UNKNOWN
+ITEM-0097,Pepper Jack,UNKNOWN
+ITEM-0098,Provolone,UNKNOWN
+ITEM-0099,"All-American Club Meats (Ham, Turkey, Bacon)",UNKNOWN
+ITEM-0100,Bacon (2 strips),UNKNOWN
+ITEM-0101,Chicken Salad,UNKNOWN
+ITEM-0102,Cold Cut Combo® Meats,UNKNOWN
+ITEM-0103,Meatballs,UNKNOWN
+ITEM-0104,Pastrami**,UNKNOWN
+ITEM-0105,"Pepperoni, (3 slices)",UNKNOWN
+ITEM-0106,Rotisserie-Style Chicken,UNKNOWN
+ITEM-0107,Steak (no cheese),UNKNOWN
+ITEM-0108,"Subway Club® Meats (Turkey, Ham, Roast Beef)",UNKNOWN
+ITEM-0109,DESSERTS & SIDES,UNKNOWN
+ITEM-0110,Cookies & Sides,UNKNOWN
+ITEM-0111,Chocolate Chip Cookie,UNKNOWN
+ITEM-0112,Double Chocolate Cookie,UNKNOWN
+ITEM-0113,Oatmeal Raisin Cookie,UNKNOWN
+ITEM-0114,Naturally Flavored Raspberry Cheesecake Cookie,UNKNOWN
+ITEM-0115,White Chip Macadamia Nut Cookie,UNKNOWN
+ITEM-0116,Applesauce**,UNKNOWN
+ITEM-0117,Hash Browns**,UNKNOWN
+ITEM-0118,Soup** (8 oz. bowl),UNKNOWN
+ITEM-0119,Broccoli Cheddar**,UNKNOWN
+ITEM-0120,Chicken Noodle**,UNKNOWN
+ITEM-0121,Loaded Baked Potato with Bacon**,UNKNOWN

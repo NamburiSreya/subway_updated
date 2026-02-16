@@ -1,0 +1,11 @@
+location_id,city,state,address,validation_status
+TX-HOU-01,Houston,TX,1001 McKinney St Houston TX 77002,VALID
+TX-HOU-02,Houston,TX,2710 Travis St Houston TX 77006,VALID
+TX-DAL-01,Dallas,TX,1222 Commerce St Suite 150 Dallas TX 75202,VALID
+TX-DAL-02,Dallas,TX,400 N St Paul St Suite 100 Dallas TX 75201,VALID
+TX-AUS-01,Austin,TX,100 Congress Ave Suite 200 Austin TX 78701,VALID
+TX-AUS-02,Austin,TX,7709 E Ben White Blvd Austin TX 78741,VALID
+TX-SA-01,San Antonio,TX,240 E Houston St San Antonio TX 78205,VALID
+TX-SA-02,San Antonio,TX,1315 S St Mary’s St San Antonio TX 78205,VALID
+TX-FW-01,Fort Worth,TX,1200 8th Ave Suite B Fort Worth TX 76104,VALID
+TX-FW-02,Fort Worth,TX,800 E Allen Ave Fort Worth TX 76104,VALID
