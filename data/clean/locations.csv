@@ -1,11 +1,46 @@
-location_id,city,state,store_url,source_title
-TX-HOU-1,Houston,TX,https://restaurants.subway.com/united-states/tx/houston/9569-s-main-street,Subway® Restaurants | SUBWAY at 9569 S. Main Street Houston TX
-TX-HOU-2,Houston,TX,https://restaurants.subway.com/united-states/tx/houston,"Subway Locations in Houston, TX| Subs, Sandwiches, Salads"
-TX-DAL-1,Dallas,TX,https://restaurants.subway.com/united-states/tx/dallas,"Subway Locations in Dallas, TX| Subs, Sandwiches, Salads"
-TX-DAL-2,Dallas,TX,https://restaurants.subway.com/united-states/tx/dallas/2025-irving-blvd,"Subway® Restaurants - Sandwiches, Salads, Wraps & More | SUBWAY at 2025 Irving Blvd Dallas TX"
-TX-AUS-1,Austin,TX,https://restaurants.subway.com/united-states/tx/austin,"Subway Locations in Austin, TX| Subs, Sandwiches, Salads"
-TX-AUS-2,Austin,TX,https://restaurants.subway.com/united-states/tx/austin/3600-n-capital-of-texas-hwy,"Subway® Restaurants - Sandwiches, Salads, Wraps & More | SUBWAY at 3600 N. Capital of Texas Hwy Austin TX"
-TX-SAN-1,San Antonio,TX,https://restaurants.subway.com/united-states/tx/san-antonio,"Subway Locations in San Antonio, TX| Subs, Sandwiches, ..."
-TX-SAN-2,San Antonio,TX,https://restaurants.subway.com/united-states/tx/san-antonio/1621-n-main-ave,SUBWAY at 1621 N Main Ave San Antonio TX
-TX-FOR-1,Fort Worth,TX,https://restaurants.subway.com/united-states/tx/ft-worth,"Subway Locations in Ft. Worth, TX| Subs, Sandwiches, Salads"
-TX-FOR-2,Fort Worth,TX,https://restaurants.subway.com/united-states/tx/fort-worth/5800-n-tarrant-pkwy,"Subway® Restaurants - Sandwiches, Salads, Wraps & More | SUBWAY at 5800 N. Tarrant Pkwy. Fort Worth TX"
+location_id,city,state,street_address,store_url,source_title,store_type,city_scraped,state_scraped,zip_code
+TX-HOU-01,Houston,TX,,https://restaurants.subway.com/united-states/tx/houston,"Subway Locations in Houston, TX| Subs, Sandwiches, Salads",downtown,,,
+TX-HOU-02,Westheimer Houston,TX,,https://restaurants.subway.com/united-states/tx/houston/7507-westheimer,Subway® Restaurants | SUBWAY at 7507 Westheimer Houston TX,suburb,,,
+TX-HOU-03,Harrisburg Houston,TX,,https://restaurants.subway.com/united-states/tx/houston/6822-harrisburg,"Subway® Restaurants - Sandwiches, Salads, Wraps & More | SUBWAY at 6822 Harrisburg Houston TX",suburb,,,
+TX-DAL-01,Dallas,TX,,https://restaurants.subway.com/united-states/tx/dallas,"Subway Locations in Dallas, TX| Subs, Sandwiches, Salads",downtown,,,
+TX-DAL-02,Irving Blvd Dallas,TX,,https://restaurants.subway.com/united-states/tx/dallas/2025-irving-blvd,"Subway® Restaurants - Sandwiches, Salads, Wraps & More | SUBWAY at 2025 Irving Blvd Dallas TX",downtown,,,
+TX-DAL-03,S Beltline Dallas,TX,,https://restaurants.subway.com/united-states/tx/dallas/102-s-beltline,"Sandwiches, Salads, Wraps & More | SUBWAY at 102 S Beltline Dallas TX",mall,,,
+TX-AUS-01,Austin,TX,,https://restaurants.subway.com/united-states/tx/austin,"Subway Locations in Austin, TX| Subs, Sandwiches, Salads",downtown,,,
+TX-AUS-02,Jester Blvd Austin,TX,,https://restaurants.subway.com/united-states/tx/austin/6507-jester-blvd,"Subway® Restaurants - Sandwiches, Salads, Wraps & More | SUBWAY at 6507 Jester Blvd Austin TX",mall,,,
+TX-AUS-03,N. Capital of Texas Hwy Austin,TX,,https://restaurants.subway.com/united-states/tx/austin/3600-n-capital-of-texas-hwy,SUBWAY at 3600 N. Capital of Texas Hwy Austin TX,mall,,,
+TX-SAN-01,San Antonio,TX,,https://restaurants.subway.com/united-states/tx/san-antonio,"Subway Locations in San Antonio, TX| Subs, Sandwiches, ...",suburb,,,
+TX-SAN-02,E San Antonio,TX,,https://restaurants.subway.com/united-states/tx/san-antonio/5130-n-loop-1604-e,SUBWAY at 5130 N Loop 1604 E San Antonio TX,downtown,,,
+TX-SAN-03,Center Parkway San Antonio,TX,,https://restaurants.subway.com/united-states/tx/san-antonio/1171-at&t-center-parkway,"Subway® Restaurants - Sandwiches, Salads, Wraps & More | SUBWAY at 1171 AT&T Center Parkway San Antonio TX",highway,,,
+TX-FOR-01,Fort Worth,TX,,https://restaurants.subway.com/united-states/tx/ft-worth,"Subway Locations in Ft. Worth, TX| Subs, Sandwiches, Salads",suburb,,,
+TX-FOR-02,N. Tarrant Pkwy. Fort Worth,TX,,https://restaurants.subway.com/united-states/tx/fort-worth/5800-n-tarrant-pkwy,"Subway® Restaurants - Sandwiches, Salads, Wraps & More | SUBWAY at 5800 N. Tarrant Pkwy. Fort Worth TX",mall,,,
+TX-FOR-03,Fort Worth,TX,,https://restaurants.subway.com/united-states/tx/fort-worth,"Subway Locations in Fort Worth, TX| Subs, Sandwiches, Salads",downtown,,,
+CA-LOS-01,Los Angeles,CA,,https://restaurants.subway.com/united-states/ca/los-angeles,"Subway Locations in Los Angeles, CA| Subs, Sandwiches, Salads",suburb,,,
+CA-LOS-02,N Broadway Los Angeles,CA,,https://restaurants.subway.com/united-states/ca/los-angeles/3024-n-broadway,"Subway® Restaurants - Sandwiches, Salads, Wraps & More | SUBWAY at 3024 N Broadway Los Angeles CA",suburb,,,
+CA-LOS-03,Los Angeles,CA,,https://restaurants.subway.com/united-states/ca/los-angeles/800-north-alameda-st,Subway ® Los Angeles Union Station,mall,,,
+CA-SAN-01,San Diego,CA,,https://restaurants.subway.com/united-states/ca/san-diego,"Subway Locations in San Diego, CA| Subs, Sandwiches, ...",highway,,,
+CA-SAN-02,St San Diego,CA,,https://restaurants.subway.com/united-states/ca/san-diego/32nd-st,"Subway® Restaurants - Sandwiches, Salads, Wraps & More | SUBWAY at 32nd St San Diego CA",mall,,,
+CA-SAN-03,University Ave San Diego,CA,,https://restaurants.subway.com/united-states/ca/san-diego/3310-university-ave,SUBWAY at 3310 University Ave San Diego CA,mall,,,
+CA-SAN-01,San Jose,CA,,https://restaurants.subway.com/united-states/ca/san-jose,"Subway Locations in San Jose, CA| Subs, Sandwiches, Salads",mall,,,
+CA-SAN-02,E San Carlos St. San Jose,CA,,https://restaurants.subway.com/united-states/ca/san-jose/475-e-san-carlos-st,"Subway® Restaurants - Sandwiches, Salads, Wraps & More | SUBWAY at 475 E San Carlos St. San Jose CA",highway,,,
+CA-SAN-03,Saratoga Ave. San Jose,CA,,https://restaurants.subway.com/united-states/ca/san-jose/1600-saratoga-ave,"Sandwiches, Salads, Wraps & More | SUBWAY at 1600 Saratoga Ave. San Jose CA",mall,,,
+CA-SAN-01,San Francisco,CA,,https://restaurants.subway.com/united-states/ca/san-francisco,"Subway Locations in San Francisco, CA",downtown,,,
+CA-SAN-02,St San Francisco,CA,,https://restaurants.subway.com/united-states/ca/san-francisco/700-4th-st,"Subway® Restaurants - Sandwiches, Salads, Wraps & More | SUBWAY at 700 4th St San Francisco CA",highway,,,
+CA-SAN-03,Font Blvd San Francisco,CA,,https://restaurants.subway.com/united-states/ca/san-francisco/750-font-blvd,SUBWAY at 750 Font Blvd San Francisco CA,downtown,,,
+CA-SAC-01,Sacramento,CA,,https://restaurants.subway.com/united-states/ca/sacramento,"Subway Locations in Sacramento, CA| Subs, Sandwiches, Salads",downtown,,,
+CA-SAC-02,W El Camino Ave Sacramento,CA,,https://restaurants.subway.com/united-states/ca/sacramento/2550-w-el-camino-ave,"Subway® Restaurants - Sandwiches, Salads, Wraps & More | SUBWAY at 2550 W El Camino Ave Sacramento CA",downtown,,,
+CA-SAC-03,J Street Sacramento,CA,,https://restaurants.subway.com/united-states/ca/sacramento/731-j-street,Subway® Restaurants | SUBWAY at 731 J Street Sacramento CA,highway,,,
+FL-MIA-01,Miami,FL,,https://restaurants.subway.com/united-states/fl/miami,"Subway Locations in Miami, FL| Subs, Sandwiches, Salads",highway,,,
+FL-MIA-02,St Miami,FL,,https://restaurants.subway.com/united-states/fl/miami/9326-sw-56th-st,"Subway® Restaurants - Sandwiches, Salads, Wraps & More | SUBWAY at 9326 SW 56th St Miami FL",highway,,,
+FL-MIA-03,Street Miami,FL,,https://restaurants.subway.com/united-states/fl/miami/1575-sw-8th-street,SUBWAY at 1575 SW 8th Street Miami FL,suburb,,,
+FL-ORL-01,Orlando,FL,,https://restaurants.subway.com/united-states/fl/orlando,"Subway Locations in Orlando, FL| Subs, Sandwiches, Salads",highway,,,
+FL-ORL-02,S Orange Ave Orlando,FL,,https://restaurants.subway.com/united-states/fl/orlando/7515-s-orange-ave,"Subway® Restaurants - Sandwiches, Salads, Wraps & More | SUBWAY at 7515 S Orange Ave Orlando FL",suburb,,,
+FL-ORL-03,International Dr. Orlando,FL,,https://restaurants.subway.com/united-states/fl/orlando/5740-international-dr,SUBWAY at 5740 International Dr. Orlando FL,suburb,,,
+FL-TAM-01,Tampa,FL,,https://restaurants.subway.com/united-states/fl/tampa,"Subway Locations in Tampa, FL| Subs, Sandwiches, Salads",highway,,,
+FL-TAM-02,N Florida Ave Tampa,FL,,https://restaurants.subway.com/united-states/fl/tampa/8410-n-florida-ave,"Subway® Restaurants - Sandwiches, Salads, Wraps & More | SUBWAY at 8410 N Florida Ave Tampa FL",downtown,,,
+FL-TAM-03,E Madison St Tampa,FL,,https://restaurants.subway.com/united-states/fl/tampa/212-e-madison-st,SUBWAY at 212 E Madison St Tampa FL,suburb,,,
+FL-JAC-01,Jacksonville,FL,,https://restaurants.subway.com/united-states/fl/jacksonville,"Subway Locations in Jacksonville, FL| Subs, Sandwiches ...",highway,,,
+FL-JAC-02,Southside Blvd Jacksonville,FL,,https://restaurants.subway.com/united-states/fl/jacksonville/4375-southside-blvd,SUBWAY at 4375 Southside Blvd Jacksonville FL,mall,,,
+FL-JAC-03,Street Plaza Jacksonville,FL,,https://restaurants.subway.com/united-states/fl/jacksonville/7451-103rd-street-plaza,"Subway® Restaurants - Sandwiches, Salads, Wraps & More | SUBWAY at 7451 103rd Street Plaza Jacksonville FL",suburb,,,
+FL-FOR-01,Fort Lauderdale,FL,,https://restaurants.subway.com/united-states/fl/fort-lauderdale,"Subway Locations in Fort Lauderdale, FL",mall,,,
+FL-FOR-02,St Fort Lauderdale,FL,,https://restaurants.subway.com/united-states/fl/fort-lauderdale/819-se-17th-st,"Subway® Restaurants - Sandwiches, Salads, Wraps & More | SUBWAY at 819 SE 17th St Fort Lauderdale FL",campus,,,
+FL-FOR-03,Fort Lauderdale,FL,,https://restaurants.subway.com/united-states/fl/ft-lauderdale,"Ft Lauderdale - Subs, Sandwiches, Salads",suburb,,,

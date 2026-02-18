@@ -2,7 +2,7 @@ import os
 import urllib.request
 
 NUTRITION_URL = "https://www.subway.com/en-us/-/media/northamerica/usa/nutrition/nutritiondocuments/2025/us_nutrition_w4_eng_9-2025.pdf"
-INGREDIENTS_URL = "https://www.subway.com/-/media/northamerica/usa/nutrition/nutritiondocuments/us_ingredients_eng.pdf"
+INGREDIENTS_URL = "https://www.subway.com/en-us/-/media/northamerica/usa/nutrition/nutritiondocuments/2025/us_ingredients_eng_1-23-25.pdf"
 
 os.makedirs("data/raw", exist_ok=True)
 
